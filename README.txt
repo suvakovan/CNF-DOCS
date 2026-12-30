@@ -1,4 +1,4 @@
-MEViT / ConvFormer-Nano website
+CFN / ConvFormer-Nano website
 
 Extract the ZIP and open index.html in a browser. No installation or web server is required.
 
